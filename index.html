@@ -1,16 +1,33 @@
 <!DOCTYPE html>
-<html>
-<head> 
-<meta charset="utf-8"> 
-<title>外部JavaScript</title> 
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-	
-<h1>我的 Web 页面</h1>
-<p id="demo">一个段落。</p>
-<button type="button" onclick="myFunction()">点击这里</button>
-<p><b>注释：</b>myFunction 保存在名为 "myScript.js" 的外部文件中。</p>
-<script src="myScript.js"></script>
-	
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item active"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn" title="切换主题"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn" title="切换语言"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1>首页</h1>
+        <p>欢迎来到我的网站！点击上方“图片”或“视频”可以跳转到对应页面。</p>
+        <img src="images/background/甘城なつき - oyasumi.png" class="home-image">
+    </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>

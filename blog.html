@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博客 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn" title="切换主题"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn" title="切换语言"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1><i class="fa-solid fa-pen-nib"></i> 博客</h1>
+        <p class="page-desc">记录日常随笔、学习笔记和生活分享，后续可以继续添加新文章。</p>
+
+        <div class="blog-list">
+            <article class="blog-card">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2025-01-10</span>
+                    <span class="blog-tag">建站记录</span>
+                </div>
+                <h2>建站第一篇：从零开始</h2>
+                <p>记录搭建这个个人小站的过程，包括导航栏、图片页、视频页和页面拆分思路。</p>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2025-01-15</span>
+                    <span class="blog-tag">学习笔记</span>
+                </div>
+                <h2>最近在读的书</h2>
+                <p>简单整理最近读过的几本书，以及一些印象比较深的句子和想法。</p>
+            </article>
+
+            <article class="blog-card">
+                <div class="blog-meta">
+                    <span><i class="fa-regular fa-calendar"></i> 2025-01-20</span>
+                    <span class="blog-tag">生活随笔</span>
+                </div>
+                <h2>周末小记</h2>
+                <p>随手记录周末的天气、心情和一些生活碎片，保持简单轻松的节奏。</p>
+            </article>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日程 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn" title="切换主题"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn" title="切换语言"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1><i class="fa-solid fa-calendar-days"></i> 日程</h1>
+        <p class="page-desc">这里用来记录近期计划和待办安排，保持简单清晰，方便随时查看。</p>
+
+        <!-- 概览卡片 -->
+        <div class="simple-cards schedule-summary">
+            <div class="simple-card">
+                <h3><i class="fa-solid fa-sun"></i> 今日</h3>
+                <p>2 项待办</p>
+            </div>
+            <div class="simple-card">
+                <h3><i class="fa-solid fa-list-check"></i> 本周</h3>
+                <p>5 项计划</p>
+            </div>
+            <div class="simple-card">
+                <h3><i class="fa-solid fa-bell"></i> 提醒</h3>
+                <p>1 条重要事项</p>
+            </div>
+        </div>
+
+        <!-- 日程列表 -->
+        <div class="schedule-list">
+            <div class="schedule-item">
+                <div class="schedule-date">
+                    <span class="day">今天</span>
+                    <span class="time">20:00</span>
+                </div>
+                <div class="schedule-info">
+                    <h3>整理网站图片与视频内容</h3>
+                    <p>补充示例素材，调整页面排版。</p>
+                </div>
+                <span class="schedule-tag">待办</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-date">
+                    <span class="day">明天</span>
+                    <span class="time">10:00</span>
+                </div>
+                <div class="schedule-info">
+                    <h3>更新博客随笔</h3>
+                    <p>记录最近的学习进度和想法。</p>
+                </div>
+                <span class="schedule-tag">计划</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-date">
+                    <span class="day">周六</span>
+                    <span class="time">15:00</span>
+                </div>
+                <div class="schedule-info">
+                    <h3>整理音乐歌单</h3>
+                    <p>把最近常听的歌加入歌单页面。</p>
+                </div>
+                <span class="schedule-tag">计划</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-date">
+                    <span class="day">周日</span>
+                    <span class="time">全天</span>
+                </div>
+                <div class="schedule-info">
+                    <h3>休息与自由安排</h3>
+                    <p>放松一下，顺便检查网站细节。</p>
+                </div>
+                <span class="schedule-tag done">已完成</span>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item active"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1>视频展示</h1>
+        <p>这是一个简单的视频播放区。</p>
+        <div class="video-box">
+            <!-- 使用公开测试视频，后续可换成本地 mp4 文件 -->
+            <video controls poster="https://picsum.photos/id/1025/600/350">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                你的浏览器不支持 video 标签。
+            </video>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音乐 / 歌单 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn" title="切换主题"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn" title="切换语言"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1><i class="fa-solid fa-music"></i> 音乐 / 歌单</h1>
+        <p class="page-desc">这里整理了我常听的歌单和喜欢的音乐，后续可以随时替换或增加。</p>
+
+        <!-- 歌单卡片 -->
+        <div class="simple-cards">
+            <div class="simple-card music-card">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>每日循环歌单</h3>
+                <p>流行 / 轻音乐 · 12 首</p>
+            </div>
+            <div class="simple-card music-card">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>安静学习专用</h3>
+                <p>纯音乐 / Lo-fi · 20 首</p>
+            </div>
+            <div class="simple-card music-card">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>周末放松合集</h3>
+                <p>民谣 / 独立音乐 · 15 首</p>
+            </div>
+        </div>
+
+        <!-- 简单音频试听区 -->
+        <div class="audio-preview">
+            <h2><i class="fa-solid fa-circle-play"></i> 单曲试听</h2>
+            <p>示例音频，后续可替换成你自己的本地 mp3 文件。</p>
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                你的浏览器不支持 audio 标签。
+            </audio>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

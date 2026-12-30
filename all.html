@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全部 - 我的网站</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="index.html"><i class="fa-solid fa-house"></i> 首页</a></li>
+            <li class="nav-item"><a href="images.html"><i class="fa-solid fa-image"></i> 图片</a></li>
+            <li class="nav-item"><a href="videos.html"><i class="fa-solid fa-video"></i> 视频</a></li>
+            <li class="nav-item"><a href="about.html"><i class="fa-solid fa-address-card"></i> 关于</a></li>
+            <li class="nav-item active"><a href="all.html"><i class="fa-solid fa-grip"></i> 全部</a></li>
+            <li class="divider"></li>
+            <li><button class="tool-btn" id="themeBtn" title="切换主题"><i class="fa-solid fa-palette"></i></button></li>
+            <li><button class="tool-btn" id="langBtn" title="切换语言"><i class="fa-solid fa-earth-asia"></i></button></li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <h1>全部板块</h1>
+        <p class="all-desc">点击下方卡片，跳转到对应页面。</p>
+
+        <div class="all-cards-grid">
+            <!-- 图片 -->
+            <a href="images.html" class="nav-card">
+                <i class="fa-solid fa-image"></i>
+                <h2>图片</h2>
+                <p>浏览图片展示</p>
+            </a>
+
+            <!-- 视频 -->
+            <a href="videos.html" class="nav-card">
+                <i class="fa-solid fa-video"></i>
+                <h2>视频</h2>
+                <p>观看视频内容</p>
+            </a>
+
+            <!-- 关于 -->
+            <a href="about.html" class="nav-card">
+                <i class="fa-solid fa-address-card"></i>
+                <h2>关于</h2>
+                <p>网站基本信息与用途</p>
+            </a>
+
+            <!-- 音乐 / 歌单 -->
+            <a href="music.html" class="nav-card">
+                <i class="fa-solid fa-music"></i>
+                <h2>音乐 / 歌单</h2>
+                <p>常听歌单与音乐分享</p>
+            </a>
+
+            <!-- 博客 -->
+            <a href="blog.html" class="nav-card">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h2>博客</h2>
+                <p>日常随笔与学习笔记</p>
+            </a>
+
+            <!-- 日程 -->
+            <a href="schedule.html" class="nav-card">
+                <i class="fa-solid fa-calendar-days"></i>
+                <h2>日程</h2>
+                <p>计划与待办安排</p>
+            </a>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
